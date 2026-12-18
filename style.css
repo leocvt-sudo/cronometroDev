@@ -1,0 +1,55 @@
+@import url('https://fontsgoogleapis.com/css2?family=Roboto:wght400;7010&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+
+}
+
+body {
+    background: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+h1 {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 58px;
+    color: #03fa0f;
+    text-align: center;
+    margin-top: 126px;
+    margin-bottom: 26px;
+
+}
+
+button {
+    background: #03fa0f;
+    box-shadow: 0px 18px 40px rgba(3, 250, 15, 0.25);
+    border-radius: 10px;
+    width: 342px;
+    height: 72px;
+    color: #000000;
+    font-weight: 700;
+    font-size: 36px;
+    margin-top: 80px;
+    border: none;
+    cursor: pointer;
+
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.8;
+}
